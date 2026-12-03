@@ -100,7 +100,13 @@
       "channel": null,
       "key": "2026-12-02-P3",
       "status": "skipped_after_class"
+    },
+    {
+      "at_utc": "2026-12-03T04:30:29Z",
+      "channel": null,
+      "key": "2026-12-03-P2",
+      "status": "skipped_after_class"
     }
   ],
-  "updated_at_utc": "2026-12-02T07:25:32Z"
+  "updated_at_utc": "2026-12-03T04:30:29Z"
 }
