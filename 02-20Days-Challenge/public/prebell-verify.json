@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "summary": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "timezone": "UTC+8",
     "heartbeat": true,
-    "expected": 1,
+    "expected": 2,
     "attempted": 0,
     "sent": 0,
     "failed": 0,
     "skipped_late": 0,
-    "skipped_after_class": 1,
+    "skipped_after_class": 2,
     "duplicate": 0,
     "skipped_early": 0,
     "throttled": 0,
-    "no_schedule": 3,
+    "no_schedule": 2,
     "per_period": {
       "P1": 1,
       "P2": 1,
@@ -22,20 +22,20 @@
     },
     "channels_used": [],
     "latency_ms": {
-      "max": 8132024,
-      "avg": 2033006
+      "max": 9191538,
+      "avg": 4555362
     },
-    "chain_head": "fc7ec95c4ea517f1",
+    "chain_head": "0c70fea2bc551bd8",
     "chain_len": 4
   },
   "verify": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "key_triplet_ok": false,
     "chain_ok": true,
     "count_ok": true,
     "no_future_ts": true,
     "records": 4,
-    "expected": 1,
+    "expected": 2,
     "all_ok": false
   }
 }
