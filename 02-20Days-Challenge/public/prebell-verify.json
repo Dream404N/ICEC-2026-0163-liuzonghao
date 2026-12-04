@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "summary": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "timezone": "UTC+8",
     "heartbeat": true,
     "expected": 2,
@@ -22,14 +22,14 @@
     },
     "channels_used": [],
     "latency_ms": {
-      "max": 9191538,
-      "avg": 4555362
+      "max": 5870575,
+      "avg": 2337037
     },
-    "chain_head": "0c70fea2bc551bd8",
+    "chain_head": "60c7af325eb3b261",
     "chain_len": 4
   },
   "verify": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "key_triplet_ok": false,
     "chain_ok": true,
     "count_ok": true,
