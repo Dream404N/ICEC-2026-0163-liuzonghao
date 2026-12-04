@@ -118,7 +118,13 @@
       "channel": null,
       "key": "2026-12-04-P2",
       "status": "skipped_after_class"
+    },
+    {
+      "at_utc": "2026-12-04T06:07:57Z",
+      "channel": null,
+      "key": "2026-12-04-P3",
+      "status": "skipped_after_class"
     }
   ],
-  "updated_at_utc": "2026-12-04T03:37:50Z"
+  "updated_at_utc": "2026-12-04T06:07:57Z"
 }
